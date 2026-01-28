@@ -26,10 +26,9 @@ h2 {
 
 <h2>Registration Successful</h2>
 
-<p>User ID: ${student.userid}</p>
-<p>Name: ${student.name}</p>
-<p>Email: ${student.email}</p>
-<p>Country: ${student.country}</p>
+<p><strong>User ID:</strong> ${student.userid}</p>
+<p><strong>Name:</strong> ${student.name}</p>
+<p><strong>Email:</strong> ${student.email}</p>
 
 </body>
 </html>
